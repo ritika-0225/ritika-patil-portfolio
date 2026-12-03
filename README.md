@@ -2,7 +2,7 @@
 
 A personal portfolio website presenting my work, skills and experience in data analytics and machine learning.
 
-**Live site:** [https://your-site-name.netlify.app](https://your-site-name.netlify.app)
+**Live site:** https://ritika-0225.github.io/ritika-patil-portfolio/
 
 ## Purpose
 
